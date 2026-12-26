@@ -1,0 +1,44 @@
+
+=== STUDENT MARKS ANALYSIS SYSTEM ===
+1. Enter / replace marks
+2. Display student report
+3. Class summary
+4. Exit
+Enter choice (1-4): Number of students (1-50): 
+Student 1:
+  Subject 1 mark (0-100):   Subject 2 mark (0-100):   Subject 3 mark (0-100):   Subject 4 mark (0-100):   Subject 5 mark (0-100): 
+Student 2:
+  Subject 1 mark (0-100):   Subject 2 mark (0-100):   Subject 3 mark (0-100):   Subject 4 mark (0-100):   Subject 5 mark (0-100): Marks recorded successfully.
+
+=== STUDENT MARKS ANALYSIS SYSTEM ===
+1. Enter / replace marks
+2. Display student report
+3. Class summary
+4. Exit
+Enter choice (1-4): 
+Student   S1   S2   S3   S4   S5   Total  Average  Result
+----------------------------------------------------------
+1          90   80   70   60   50    350    70.00  PASS
+2          40   39   70   80   90    319    63.80  FAIL
+
+=== STUDENT MARKS ANALYSIS SYSTEM ===
+1. Enter / replace marks
+2. Display student report
+3. Class summary
+4. Exit
+Enter choice (1-4): 
+Class average: 66.90 / 100
+Top student: Student 1 (350 / 500)
+Passed: 1 | Failed: 1
+Subject 1 average: 65.00
+Subject 2 average: 59.50
+Subject 3 average: 70.00
+Subject 4 average: 70.00
+Subject 5 average: 70.00
+
+=== STUDENT MARKS ANALYSIS SYSTEM ===
+1. Enter / replace marks
+2. Display student report
+3. Class summary
+4. Exit
+Enter choice (1-4): Goodbye!
